@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taimoor Hassan CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body, html {
+        height: 100%;
+        font-family: 'Poppins', sans-serif;
+        color: #f0f0f0;
+        background-image: url('assets/taimoor.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        scroll-behavior: smooth;
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      backdrop-filter: blur(6px);
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 0;
+    }
+    .container {
+      max-width: 880px;
+      margin: auto;
+      padding: 50px 20px;
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 1.6s ease;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    .profile {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #00bcd4;
+      box-shadow: 0 0 20px rgba(0,255,255,0.4);
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 42px;
+      font-weight: 700;
+      background: linear-gradient(to right, #00bcd4, #2196f3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #00bcd4;
+      border-bottom: 1px solid #00bcd4;
+      padding-bottom: 6px;
+      margin-top: 35px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul li::before {
+      content: "✦ ";
+      color: #00bcd4;
+    }
+    p, li {
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    a {
+      color: #ffeb3b;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #00bcd4;
+      color: #000;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(0, 255, 255, 0.3);
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="container">
+    <img src="assets/taimoor.jpg" alt="Taimoor Hassan" class="profile" />
+    <h1>Taimoor Hassan</h1>
+    <p><strong>IT Trainee | AI Automation Builder | Government Tech Aspirant</strong></p>
+
+    <h2>📧 Contact</h2>
+    <ul>
+      <li>Email: <strong>taimoorhassansamiullahjan@gmail.com</strong></li>
+      <li>Portfolio: <a href="https://th-portfolio-five.vercel.app/" target="_blank">Visit Portfolio</a></li>
+      <li>GitHub: <a href="https://github.com/taimoor-hassan01" target="_blank">taimoor-hassan01</a></li>
+      <li>Chatbot: <a href="https://web-production-bad39.up.railway.app/" target="_blank">Visit Chatbot</a></li>
+    </ul>
+
+    <h2>🎓 Education</h2>
+    <p>Completed Intermediate (Pre-Engineering) with 46%.<br />
+       Currently enrolled in Governor Sindh Initiative for Artificial Intelligence (Python, Web Dev, Agentic AI).</p>
+
+    <h2>🛠️ Skills</h2>
+    <ul>
+      <li>Python (Automation, Gemini API)</li>
+      <li>React, Next.js, TypeScript</li>
+      <li>Agentic AI, App Automation, Hugging Face</li>
+      <li>Image Generation, Batch Video Creation</li>
+      <li>GitHub, VS Code</li>
+    </ul>
+
+    <h2>🚀 Projects</h2>
+    <p>Built AI chatbot using Gemini API, developed e-commerce site with Next.js, automated media workflows with Python, and batch generated branded videos for social platforms.</p>
+
+    <h2>🙋 About Me</h2>
+    <p>I’m a self taught builder with a passion for automation and creative tech. I learn best through Urdu/Hindi tutorials and hands on experimentation. My goal is to contribute to Pakistan’s digital future through reliable, scalable systems.</p>
+
+    <h2>🔮 Personal Highlights</h2>
+    <ul>
+      <li>⚡ Persistent learner who thrives on solving errors</li>
+      <li>💡 Creative thinker with a modular coding mindset</li>
+      <li>🤖 Passionate about integrating AI into public services</li>
+      <li>🌐 Focused on long term scalability and reliability</li>
+    </ul>
+
+    <h2>🌐 Languages</h2>
+    <ul>
+      <li>Urdu</li>
+      <li>English</li>
+    </ul>
+
+    <h2>📌 Availability</h2>
+    <ul>
+      <li>Ready for full time government placement</li>
+      <li>Preferred location: Karachi (Gulshan-e-Iqbal)</li>
+      <li>Open to flexible shifts and relocation</li>
+    </ul>
+
+    <a href="https://th-portfolio-five.vercel.app/" class="button" target="_blank">👨‍💻 Launch Portfolio</a>
+  </div>
+</body>
+</html>
